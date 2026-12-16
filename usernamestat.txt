@@ -1,1380 +1,1380 @@
 @
 id:0001
-Данные игрока: Амир
+Player data: Амир
 
-Игровой никнейм: Амир
-Звание (достижения): 
+Game nickname: Амир
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (40pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (40pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Гвиневра, _, _ (сезон). Гвиневра, _, _ (за всё время).
+Reliable commanders:
+Guinevere, _, _ (season). Guinevere, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 1.00
-Процент побед: 100%
-Процент чемпионства: 100%
+Rank classic:
+Matches: 1
+Average rank: 1.00
+Win rate: 100%
+Championship rate: 100%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: +40pts
-1 месяц: +40pts
-Сезон: 
+1 day: 
+1 week: +40pts
+1 month: +40pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0002
-Данные игрока: ztery
+Player data: ztery
 
-Игровой никнейм: ztery
-Звание (достижения): 
+Game nickname: ztery
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (30pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (30pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Валир, _, _ (сезон). Валир, _, _ (за всё время).
+Reliable commanders:
+Valir, _, _ (season). Valir, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 2.00
-Процент побед: 100%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 2.00
+Win rate: 100%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: +30pts
-1 месяц: +30pts
-Сезон: 
+1 day: 
+1 week: +30pts
+1 month: +30pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0003
-Данные игрока: Simple
+Player data: Simple
 
-Игровой никнейм: Simple
-Звание (достижения): 
+Game nickname: Simple
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 3)  (0pts/50pts).  RANK draft: (warrior 5)  (30pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 3).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 3).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 3)  (0pts/50pts).  RANK draft: (warrior 5)  (30pts/50pts).
+Best in history: Current season: RANK classic: (warrior 3).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 3).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Пополь и Купа, Калеа, _ (сезон). Пополь и Купа, Калеа, _ (за всё время).
+Reliable commanders:
+Popol and Kupa, Kalea, _ (season). Popol and Kupa, Kalea, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 4
-Средний ранг: 2.50
-Процент побед: 100%
-Процент чемпионства: 25%
+Rank classic:
+Matches: 4
+Average rank: 2.50
+Win rate: 100%
+Championship rate: 25%
 
-Ранг draft:
-Матчи: 1
-Средний ранг: 2.00
-Процент побед: 100%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 1
+Average rank: 2.00
+Win rate: 100%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: +100pts
-1 месяц: +100pts
-Сезон: 
+1 day: 
+1 week: +100pts
+1 month: +100pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: +30pts
-1 месяц: +30pts
-Сезон: 
+1 day: 
+1 week: +30pts
+1 month: +30pts
+Season: 
 @
 
 
 @
 id:0004
-Данные игрока: takai
+Player data: takai
 
-Игровой никнейм: takai
-Звание (достижения): 
+Game nickname: takai
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (10pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (10pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Вэйл, _, _ (сезон). Вэйл, _, _ (за всё время).
+Reliable commanders:
+Vale, _, _ (season). Vale, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 4.00
-Процент побед: 100%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 4.00
+Win rate: 100%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: +10pts
-1 месяц: +10pts
-Сезон: 
+1 day: 
+1 week: +10pts
+1 month: +10pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0005
-Данные игрока: Jet
+Player data: Jet
 
-Игровой никнейм: Jet
-Звание (достижения): 
+Game nickname: Jet
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (5pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (5pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Фрейя, _, _ (сезон). Фрейя, _, _ (за всё время).
+Reliable commanders:
+Freya, _, _ (season). Freya, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 5.00
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 5.00
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: +5pts
-1 месяц: +5pts
-Сезон: 
+1 day: 
+1 week: +5pts
+1 month: +5pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0006
-Данные игрока: little
+Player data: little
 
-Игровой никнейм: little
-Звание (достижения): 
+Game nickname: little
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Гвиневра, _, _ (сезон). Гвиневра, _, _ (за всё время).
+Reliable commanders:
+Guinevere, _, _ (season). Guinevere, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 6.00
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 6.00
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: -5pts
-1 месяц: -5pts
-Сезон: 
+1 day: 
+1 week: -5pts
+1 month: -5pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0007
-Данные игрока: ecarlata
+Player data: ecarlata
 
-Игровой никнейм: ecarlata
-Звание (достижения): 
+Game nickname: ecarlata
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (10pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (10pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Лойи, Вексана, Кагура (сезон). Лойи, Вексана, Кагура (за всё время).
+Reliable commanders:
+Luo Yi, Vexana, Kagura (season). Luo Yi, Vexana, Kagura (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 3
-Средний ранг: 5.67
-Процент побед: 33%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 3
+Average rank: 5.67
+Win rate: 33%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: -10pts
-1 месяц: -10pts
-Сезон: 
+1 day: 
+1 week: -10pts
+1 month: -10pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0008
-Данные игрока: Ismar
+Player data: Ismar
 
-Игровой никнейм: Ismar
-Звание (достижения): 
+Game nickname: Ismar
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Гвинерва, _, _ (сезон). Гвинерва, _, _ (за всё время).
+Reliable commanders:
+Guinevere, _, _ (season). Guinevere, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 8.00
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 8.00
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: -25pts
-1 месяц: -25pts
-Сезон: 
+1 day: 
+1 week: -25pts
+1 month: -25pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0009
-Данные игрока: vtornick
+Player data: vtornick
 
-Игровой никнейм: vtornick
-Звание (достижения): 
+Game nickname: vtornick
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 4)  (30pts/50pts).  RANK draft: (warrior 5)  (40pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 4).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 4).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 4)  (30pts/50pts).  RANK draft: (warrior 5)  (40pts/50pts).
+Best in history: Current season: RANK classic: (warrior 4).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 4).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Гвиневра, _, _ (сезон). Гвиневра, _, _ (за всё время).
+Reliable commanders:
+Guinevere, _, _ (season). Guinevere, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 2
-Средний ранг: 1.00
-Процент побед: 100%
-Процент чемпионства: 100%
+Rank classic:
+Matches: 2
+Average rank: 1.00
+Win rate: 100%
+Championship rate: 100%
 
-Ранг draft:
-Матчи: 1
-Средний ранг: 1.00
-Процент побед: 100%
-Процент чемпионства: 100%
+Rank draft:
+Matches: 1
+Average rank: 1.00
+Win rate: 100%
+Championship rate: 100%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: +80pts
-1 месяц: +80pts
-Сезон: 
+1 day: 
+1 week: +80pts
+1 month: +80pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: +40pts
-1 месяц: +40pts
-Сезон: 
+1 day: 
+1 week: +40pts
+1 month: +40pts
+Season: 
 @
 
 
 @
 id:0010
-Данные игрока: panda
+Player data: panda
 
-Игровой никнейм: panda
-Звание (достижения): 
+Game nickname: panda
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 4)  (10pts/50pts).  RANK draft: (warrior 5)  (20pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 4).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 4).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 4)  (10pts/50pts).  RANK draft: (warrior 5)  (20pts/50pts).
+Best in history: Current season: RANK classic: (warrior 4).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 4).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Франко, _, _ (сезон). Франко, _, _ (за всё время).
+Reliable commanders:
+Franco, _, _ (season). Franco, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 2
-Средний ранг: 2.00
-Процент побед: 100%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 2
+Average rank: 2.00
+Win rate: 100%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 1
-Средний ранг: 3.00
-Процент побед: 100%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 1
+Average rank: 3.00
+Win rate: 100%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: +60pts
-1 месяц: +60pts
-Сезон: 
+1 day: 
+1 week: +60pts
+1 month: +60pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: +20pts
-1 месяц: +20pts
-Сезон: 
+1 day: 
+1 week: +20pts
+1 month: +20pts
+Season: 
 @
 
 
 @
 id:0011
-Данные игрока: Petushara2020
+Player data: Petushara2020
 
-Игровой никнейм: Petushara2020
-Звание (достижения): 
+Game nickname: Petushara2020
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (10pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (10pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Фрейя, _, _ (сезон). Фрейя, _, _ (за всё время).
+Reliable commanders:
+Freya, _, _ (season). Freya, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 4.00
-Процент побед: 100%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 4.00
+Win rate: 100%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: +10pts
-1 месяц: +10pts
-Сезон: 
+1 day: 
+1 week: +10pts
+1 month: +10pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0012
-Данные игрока: bubalex
+Player data: bubalex
 
-Игровой никнейм: bubalex
-Звание (достижения): 
+Game nickname: bubalex
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (5pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (5pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Фанни, _, _ (сезон). Фанни, _, _ (за всё время).
+Reliable commanders:
+Fanny, _, _ (season). Fanny, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 5.00
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 5.00
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: +5pts
-1 месяц: +5pts
-Сезон: 
+1 day: 
+1 week: +5pts
+1 month: +5pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0013
-Данные игрока: Leto
+Player data: Leto
 
-Игровой никнейм: Leto
-Звание (достижения): 
+Game nickname: Leto
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Москов, _, _ (сезон). Москов, _, _ (за всё время).
+Reliable commanders:
+Moskov, _, _ (season). Moskov, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 7.00
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 7.00
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: -15pts
-1 месяц: -15pts
-Сезон: 
+1 day: 
+1 week: -15pts
+1 month: -15pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0014
-Данные игрока: ystreb
+Player data: ystreb
 
-Игровой никнейм: ystreb
-Звание (достижения): 
+Game nickname: ystreb
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Линг, _, _ (сезон). Линг, _, _ (за всё время).
+Reliable commanders:
+Ling, _, _ (season). Ling, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 8.00
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 8.00
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: -25pts
-1 месяц: -25pts
-Сезон: 
+1 day: 
+1 week: -25pts
+1 month: -25pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0015
-Данные игрока: Буся37
+Player data: Буся37
 
-Игровой никнейм: Буся37
-Звание (достижения): 
+Game nickname: Буся37
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (5pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (5pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Лукас, _, _ (сезон). Лукас, _, _ (за всё время).
+Reliable commanders:
+Lucas, _, _ (season). Lucas, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 5.00
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 5.00
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: +5pts
-1 месяц: +5pts
-Сезон: 
+1 day: 
+1 week: +5pts
+1 month: +5pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0016
-Данные игрока: АсперольКа
+Player data: АсперольКа
 
-Игровой никнейм: АсперольКа
-Звание (достижения): 
+Game nickname: АсперольКа
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Лейла, _, _ (сезон). Лейла, _, _ (за всё время).
+Reliable commanders:
+Layla, _, _ (season). Layla, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 6.00
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 6.00
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: -5pts
-1 месяц: -5pts
-Сезон: 
+1 day: 
+1 week: -5pts
+1 month: -5pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0017
-Данные игрока: Furion
+Player data: Furion
 
-Игровой никнейм: Furion
-Звание (достижения): 
+Game nickname: Furion
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Лейла, _, _ (сезон). Лейла, _, _ (за всё время).
+Reliable commanders:
+Layla, _, _ (season). Layla, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 7.00
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 7.00
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: -15pts
-1 месяц: -15pts
-Сезон: 
+1 day: 
+1 week: -15pts
+1 month: -15pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0018
-Данные игрока: Линдсей
+Player data: Линдсей
 
-Игровой никнейм: Линдсей
-Звание (достижения): 
+Game nickname: Линдсей
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Пакито, _, _ (сезон). Пакито, _, _ (за всё время).
+Reliable commanders:
+Paquito, _, _ (season). Paquito, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 8.00
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 8.00
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: -25pts
-1 месяц: -25pts
-Сезон: 
+1 day: 
+1 week: -25pts
+1 month: -25pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0019
-Данные игрока: Angel_7
+Player data: Angel_7
 
-Игровой никнейм: Angel_7
-Звание (достижения): 
+Game nickname: Angel_7
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (10pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (10pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Лойи, _, _ (сезон). Лойи, _, _ (за всё время).
+Reliable commanders:
+Luo Yi, _, _ (season). Luo Yi, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 1
-Средний ранг: 4.00
-Процент побед: 100%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 1
+Average rank: 4.00
+Win rate: 100%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 
 draft:
-1 день: 
-1 неделя: +10pts
-1 месяц: +10pts
-Сезон: 
+1 day: 
+1 week: +10pts
+1 month: +10pts
+Season: 
 @
 
 
 @
 id:0020
-Данные игрока: Kreol
+Player data: Kreol
 
-Игровой никнейм: Kreol
-Звание (достижения): 
+Game nickname: Kreol
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (5pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (5pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Лилия, _, _ (сезон). Лилия, _, _ (за всё время).
+Reliable commanders:
+Lylia, _, _ (season). Lylia, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 1
-Средний ранг: 5.00
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 1
+Average rank: 5.00
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 
 draft:
-1 день: 
-1 неделя: +5pts
-1 месяц: +5pts
-Сезон: 
+1 day: 
+1 week: +5pts
+1 month: +5pts
+Season: 
 @
 
 
 @
 id:0021
-Данные игрока: Lamborghini
+Player data: Lamborghini
 
-Игровой никнейм: Lamborghini
-Звание (достижения): 
+Game nickname: Lamborghini
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Чу, _, _ (сезон). Чу, _, _ (за всё время).
+Reliable commanders:
+Chou, _, _ (season). Chou, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 1
-Средний ранг: 6.00
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 1
+Average rank: 6.00
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 
 draft:
-1 день: 
-1 неделя: -5pts
-1 месяц: -5pts
-Сезон: 
+1 day: 
+1 week: -5pts
+1 month: -5pts
+Season: 
 @
 
 
 @
 id:0022
-Данные игрока: Гусик
+Player data: Гусик
 
-Игровой никнейм: Гусик
-Звание (достижения): 
+Game nickname: Гусик
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Люнокс, _, _ (сезон). Люнокс, _, _ (за всё время).
+Reliable commanders:
+Lunox, _, _ (season). Lunox, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 1
-Средний ранг: 7.00
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 1
+Average rank: 7.00
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 
 draft:
-1 день: 
-1 неделя: -15pts
-1 месяц: -15pts
-Сезон: 
+1 day: 
+1 week: -15pts
+1 month: -15pts
+Season: 
 @
 
 
 @
 id:0023
-Данные игрока: Lichutin
+Player data: Lichutin
 
-Игровой никнейм: Lichutin
-Звание (достижения): 
+Game nickname: Lichutin
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Ван-Ван, _, _ (сезон). Ван-Ван, _, _ (за всё время).
+Reliable commanders:
+Wanwan, _, _ (season). Wanwan, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 1
-Средний ранг: 8.00
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 1
+Average rank: 8.00
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 
 draft:
-1 день: 
-1 неделя: -25pts
-1 месяц: -25pts
-Сезон: 
+1 day: 
+1 week: -25pts
+1 month: -25pts
+Season: 
 @
 
 
 @
 id:0024
-Данные игрока: All stec
+Player data: All stec
 
-Игровой никнейм: All stec
-Звание (достижения): 
+Game nickname: All stec
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (30pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (30pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Линг, _, _ (сезон). Линг, _, _ (за всё время).
+Reliable commanders:
+Ling, _, _ (season). Ling, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 2.00
-Процент побед: 100%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 2.00
+Win rate: 100%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: +30pts
-1 месяц: +30pts
-Сезон: 
+1 day: 
+1 week: +30pts
+1 month: +30pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0025
-Данные игрока: uhh_ahh
+Player data: uhh_ahh
 
-Игровой никнейм: uhh_ahh
-Звание (достижения): 
+Game nickname: uhh_ahh
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (20pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (20pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Харли, _, _ (сезон). Харли, _, _ (за всё время).
+Reliable commanders:
+Harley, _, _ (season). Harley, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 3.00
-Процент побед: 100%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 3.00
+Win rate: 100%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: +20pts
-1 месяц: +20pts
-Сезон: 
+1 day: 
+1 week: +20pts
+1 month: +20pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0026
-Данные игрока: BaBy
+Player data: BaBy
 
-Игровой никнейм: BaBy
-Звание (достижения): 
+Game nickname: BaBy
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (10pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (10pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Фрейя, _, _ (сезон). Фрейя, _, _ (за всё время).
+Reliable commanders:
+Freya, _, _ (season). Freya, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 4.00
-Процент побед: 100%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 4.00
+Win rate: 100%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: +10pts
-1 месяц: +10pts
-Сезон: 
+1 day: 
+1 week: +10pts
+1 month: +10pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0027
-Данные игрока: BOY
+Player data: BOY
 
-Игровой никнейм: BOY
-Звание (достижения): 
+Game nickname: BOY
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (5pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (5pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Ланселот, _, _ (сезон). Ланселот, _, _ (за всё время).
+Reliable commanders:
+Lancelot, _, _ (season). Lancelot, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 5.00
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 5.00
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: +5pts
-1 месяц: +5pts
-Сезон: 
+1 day: 
+1 week: +5pts
+1 month: +5pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0028
-Данные игрока: Jed
+Player data: Jed
 
-Игровой никнейм: Jed
-Звание (достижения): 
+Game nickname: Jed
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Люнокс, _, _ (сезон). Люнокс, _, _ (за всё время).
+Reliable commanders:
+Lunox, _, _ (season). Lunox, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 6.00
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 6.00
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: -5pts
-1 месяц: -5pts
-Сезон: 
+1 day: 
+1 week: -5pts
+1 month: -5pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0029
-Данные игрока: mikkogabiana
+Player data: mikkogabiana
 
-Игровой никнейм: mikkogabiana
-Звание (достижения): 
+Game nickname: mikkogabiana
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Валир, _, _ (сезон). Валир, _, _ (за всё время).
+Reliable commanders:
+Valir, _, _ (season). Valir, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 7.00
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 7.00
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: -15pts
-1 месяц: -15pts
-Сезон: 
+1 day: 
+1 week: -15pts
+1 month: -15pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
 @
 id:0030
-Данные игрока: jessmae
+Player data: jessmae
 
-Игровой никнейм: jessmae
-Звание (достижения): 
+Game nickname: jessmae
+Title (achievements): 
 
-Ранг: 
-Текущий: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
-Лучший в истории: Текущий сезон: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
-                   За всё время: RANK classic: (warrior 5).  RANK draft: (warrior 5).
+Rank: 
+Current: RANK classic: (warrior 5)  (0pts/50pts).  RANK draft: (warrior 5)  (0pts/50pts).
+Best in history: Current season: RANK classic: (warrior 5).  RANK draft: (warrior 5).  
+                   All time: RANK classic: (warrior 5).  RANK draft: (warrior 5).
 
-Метки: 
+Marks: 
 
-Надежные командиры:
-Лукас, _, _ (сезон). Лукас, _, _ (за всё время).
+Reliable commanders:
+Lucas, _, _ (season). Lucas, _, _ (all time).
 
-Количество игр и статистика:
+Games count and stats:
 
-Ранг classic:
-Матчи: 1
-Средний ранг: 8.00
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank classic:
+Matches: 1
+Average rank: 8.00
+Win rate: 0%
+Championship rate: 0%
 
-Ранг draft:
-Матчи: 0
-Средний ранг: 0.0
-Процент побед: 0%
-Процент чемпионства: 0%
+Rank draft:
+Matches: 0
+Average rank: 0.0
+Win rate: 0%
+Championship rate: 0%
 
-Статистка за время (ранговый pts):
+Stats by time (rank pts):
 classic 
-1 день: 
-1 неделя: -25pts
-1 месяц: -25pts
-Сезон: 
+1 day: 
+1 week: -25pts
+1 month: -25pts
+Season: 
 
 draft:
-1 день: 
-1 неделя: 
-1 месяц: 
-Сезон: 
+1 day: 
+1 week: 
+1 month: 
+Season: 
 @
 
 
